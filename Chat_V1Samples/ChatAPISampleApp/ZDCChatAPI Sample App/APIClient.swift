@@ -28,7 +28,7 @@ final class APIClient {
   private let chat: ZDCChatAPI
   private let eventProcessor = ChatEventsProcessor()
   
-  /// Returns true of the current chat session is in connected status
+  /// Returns true if the current chat session is in connected status
   var isChatConnected: Bool {
     return chat.connectionStatus == .connected
   }
@@ -68,7 +68,7 @@ final class APIClient {
   }
   
   /**
-   Setup ZDCChatAPI event listners
+   Setup ZDCChatAPI event listeners
    */
   private func setupListeners() {
     chat.addObserver(self, forChatLogEvents: #selector(chatLogEvent(_:)))

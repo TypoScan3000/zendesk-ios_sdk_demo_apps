@@ -31,9 +31,9 @@ enum ChatUIEventState {
 }
 
 /**
- ChatEventsProcessor takes ZDCChatEvents emmited from the ChatAPI SDK and creates ChatEvent objects.
+ ChatEventsProcessor takes ZDCChatEvents emitted from the ChatAPI SDK and creates ChatEvent objects.
  - Filters unwanted events
- - Determins if an event is new or an update to a previous event
+ - Determines if an event is new or an update to a previous event
  */
 final class ChatEventsProcessor {
   
@@ -48,7 +48,7 @@ final class ChatEventsProcessor {
   /**
    Process a ZDCChatEvent.
    Filters unwanted events.
-   Detemine if event is new or an update and call the appropriate callback
+   Determine if event is new or an update and call the appropriate callback
    
    - parameter event: ZDCChatEvent
    */
@@ -86,7 +86,7 @@ final class ChatEventsProcessor {
   }
   
   /**
-   Filter out unsupported events. As this project is intended to be a simple example only text and image attachemnts are supported
+   Filter out unsupported events. As this project is intended to be a simple example only text and image attachments are supported
    
    - parameter event: ZDCChatEvent
    
@@ -106,9 +106,9 @@ final class ChatEventsProcessor {
   }
   
   //If a VisitorUpload with this id already exists, set new (duplicate) event ID to be the
-  //same as the old one, effectifly turning it into an update.
+  //same as the old one, effectively turning it into an update.
   /**
-   Filter duplicate uploas events. This is to compinsate for a Zopim returning upload competion event as a new event. If an event is not a duplicate return it, else set duplicate events ID to be the same as the original turning it into an update
+   Filter duplicate upload events. This is to compensate for a Zopim returning upload completion event as a new event. If an event is not a duplicate return it, else set duplicate events ID to be the same as the original turning it into an update
    
    - parameter event: ZDCChatEvent
    
@@ -116,7 +116,7 @@ final class ChatEventsProcessor {
    */
   fileprivate func filterDuplicateUploads(_ event: ZDCChatEvent) -> ZDCChatEvent! {
     //If a VisitorUpload with this id already exists, set new (duplicate) event ID to be the
-    //same as the old one, effectifly turning it into an update.
+    //same as the old one, effectively turning it into an update.
 
     if event.type != .visitorUpload {
       return event
