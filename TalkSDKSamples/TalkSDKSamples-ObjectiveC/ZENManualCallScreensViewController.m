@@ -91,7 +91,7 @@
 - (void)handleLineStatusErrorWithError:(NSError *)error
 {
     self.callButton.enabled = NO;
-    self.agentAvailabilityLabel.text = @"An error occured. Please try again later";
+    self.agentAvailabilityLabel.text = @"An error occurred. Please try again later";
     self.agentAvailabilityLabel.textColor = [UIColor redColor];
     self.agentAvailabilityLabel.hidden = NO;
 

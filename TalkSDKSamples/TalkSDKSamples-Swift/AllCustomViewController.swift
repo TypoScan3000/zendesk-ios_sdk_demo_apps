@@ -175,7 +175,7 @@ class AllCustomViewController: UIViewController {
 
     private func handleLineStatusError(with error: AgentStatusError) {
         callButton.isEnabled = false
-        agentAvailabilityLabel.text = "An error occured. Please try again later"
+        agentAvailabilityLabel.text = "An error occurred. Please try again later"
         agentAvailabilityLabel.textColor = .red
         agentAvailabilityLabel.isHidden = false
 
@@ -236,7 +236,7 @@ class AllCustomViewController: UIViewController {
             disableOngoingCallControlsAndHideWithDelay()
             stopTimer()
         case .failed:
-            agentAvailabilityLabel.text = "An error occured. Please try again later"
+            agentAvailabilityLabel.text = "An error occurred. Please try again later"
             agentAvailabilityLabel.textColor = .red
             ongoingCallView.isHidden = false
             callButton.isEnabled = true

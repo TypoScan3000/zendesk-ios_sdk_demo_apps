@@ -200,7 +200,7 @@
 - (void)handleLineStatusErrorWithError:(NSError *)error
 {
     self.callButton.enabled = NO;
-    self.agentAvailabilityLabel.text = @"An error occured. Please try again later";
+    self.agentAvailabilityLabel.text = @"An error occurred. Please try again later";
     self.agentAvailabilityLabel.textColor = [UIColor redColor];
     self.agentAvailabilityLabel.hidden = NO;
 
@@ -268,7 +268,7 @@
             [self stopTimer];
             break;
         case CallStatusFailed:
-            self.agentAvailabilityLabel.text = @"An error occured. Please try again later";
+            self.agentAvailabilityLabel.text = @"An error occurred. Please try again later";
             self.agentAvailabilityLabel.textColor = [UIColor redColor];
             self.ongoingCallView.hidden = NO;
             self.callButton.enabled = YES;
